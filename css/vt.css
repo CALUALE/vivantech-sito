@@ -3,7 +3,8 @@
    - una sola azione primaria per schermata (gradiente luminoso), le altre sono "ghost";
    - testo corto, gerarchia a tre livelli (sopratitolo, titolo, una riga di beneficio);
    - movimento lento e calmo (niente lampeggi), disattivato con prefers-reduced-motion. */
-:root{--bg:#050608;--bg2:#0b0f14;--fg:#eef1f5;--muted:#9aa4b2;--line:#1f2a38;--accent:#35d0ff;--accent2:#7cf0c0;
+:root{/* palette "lago": blu notte, azzurro lago, verde del logo, ambra della finestrella del logo */
+ --bg:#0c1f2b;--bg2:#12293a;--fg:#f3f1ea;--soft:#c9d4dc;--muted:#a3b3bf;--line:#23405a;--accent:#5fb3d9;--accent2:#4fae98;--warm:#e4a95b;--ink:#08202a;
  --display:'Michroma',Arial,sans-serif;--body:'Manrope',Arial,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -14,24 +15,24 @@ a{color:inherit}
 
 /* header minimale: logo + telefono, nient'altro */
 .top{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;
- padding:calc(10px + env(safe-area-inset-top,0px)) 20px 10px;background:linear-gradient(rgba(5,6,8,.75),rgba(5,6,8,0))}
+ padding:calc(10px + env(safe-area-inset-top,0px)) 20px 10px;background:linear-gradient(rgba(12,31,43,.75),rgba(12,31,43,0))}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
-.brand img{width:62px;height:auto;filter:drop-shadow(0 0 10px rgba(53,208,255,.3))}
+.brand img{width:62px;height:auto;filter:drop-shadow(0 0 10px rgba(95,179,217,.3))}
 .brand b{font:400 clamp(16px,2.4vw,24px) var(--display);letter-spacing:.26em;text-transform:uppercase;
  background:linear-gradient(90deg,#fff,var(--accent) 55%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-top:2px}
-.tel{color:var(--fg);text-decoration:none;border:1px solid rgba(53,208,255,.4);border-radius:999px;padding:7px 14px;font-size:13px;white-space:nowrap;background:rgba(5,6,8,.4);backdrop-filter:blur(6px)}
+.tel{color:var(--fg);text-decoration:none;border:1px solid rgba(95,179,217,.4);border-radius:999px;padding:7px 14px;font-size:13px;white-space:nowrap;background:rgba(12,31,43,.4);backdrop-filter:blur(6px)}
 .tel:hover{border-color:var(--accent)}
 
 /* pulsanti */
 .btn{appearance:none;border:0;display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;cursor:pointer;
- background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04202a;font:800 14px var(--body);letter-spacing:.1em;text-transform:uppercase;
- border-radius:999px;padding:16px 26px;box-shadow:0 10px 40px -8px rgba(53,208,255,.6);transition:transform .25s,box-shadow .25s,filter .25s}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 16px 50px -8px rgba(53,208,255,.75)}
+ background:linear-gradient(90deg,var(--accent),var(--accent2));color:#08202a;font:800 14px var(--body);letter-spacing:.1em;text-transform:uppercase;
+ border-radius:999px;padding:16px 26px;box-shadow:0 10px 40px -8px rgba(95,179,217,.6);transition:transform .25s,box-shadow .25s,filter .25s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 16px 50px -8px rgba(95,179,217,.75)}
 .btn:focus-visible,.gh:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .gh{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--fg);border:1px solid rgba(255,255,255,.28);border-radius:999px;
- padding:11px 18px;font:600 13.5px var(--body);letter-spacing:.04em;background:rgba(5,8,12,.35);backdrop-filter:blur(6px);transition:border-color .2s,background .2s}
-.gh:hover{border-color:var(--accent);background:rgba(53,208,255,.08)}
+ padding:11px 18px;font:600 13.5px var(--body);letter-spacing:.04em;background:rgba(12,31,43,.35);backdrop-filter:blur(6px);transition:border-color .2s,background .2s}
+.gh:hover{border-color:var(--accent);background:rgba(95,179,217,.08)}
 .gh i{font-style:normal;opacity:.7}
 
 .eyebrow{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--accent2);margin:0 0 10px}

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Imprese · Vivantech Hub Como</title>
+<meta name="description" content="Vivantech Hub Como: fornitura di serramenti per imprese edili, posatori e partite IVA. In arrivo a Luisago (CO).">
+<meta name="theme-color" content="#0c1f2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;600;800&family=Playfair+Display:ital,wght@1,500&display=swap">
+<link rel="stylesheet" href="../css/vt.css">
+<link rel="stylesheet" href="../css/pagine.css">
+
+</head>
+<body>
+<header class="top">
+ <a class="brand" href="../"><img src="../img/logo.png" alt="Logo Vivantech"><div><b>Vivantech</b><small>Serramenti · Luisago (CO)</small></div></a>
+ <nav class="nav" aria-label="Menu principale"><a href="../chi-siamo/">Chi siamo</a><a href="../cosa-facciamo/">Cosa facciamo</a><a href="../dove-siamo/">Dove siamo</a><a href="../imprese/" aria-current="page">Imprese</a></nav>
+ <div class="acts"><a class="tel" href="tel:+390318130087" aria-label="Chiama 031 8130087"><span class="tn">031 8130087</span><span class="ti" aria-hidden="true">✆</span></a><a class="cta" href="../tre-finestre/#priorita">Il tuo progetto</a>
+ <details class="menu"><summary aria-label="Apri il menu"><span></span><span></span><span></span></summary><div class="drop"><a href="../chi-siamo/">Chi siamo</a><a href="../cosa-facciamo/">Cosa facciamo</a><a href="../dove-siamo/">Dove siamo</a><a href="../imprese/" aria-current="page">Imprese</a><a class="btn" href="../tre-finestre/#priorita">Inizia il tuo progetto</a><a class="gh" href="tel:+390318130087">Chiama 031 8130087</a></div></details></div>
+</header>
+<section class="phero hub" style="--img:url(../img/vista-lago.jpg);--pos:center 15%" data-slot="imprese-banner"><div class="wrap">
+ <p class="eyebrow"><span class="soon">In arrivo</span> Per imprese e partite IVA</p>
+ <h1 class="ttl it">Vivantech Hub Como</h1>
+ <p class="sub">Un magazzino dedicato a chi costruisce e ristruttura: serramenti per imprese edili, posatori e professionisti, con condizioni riservate alle partite IVA.</p>
+ <div class="row"><a class="btn" href="#contatto">Avvisatemi all'apertura</a></div>
+</div></section>
+<section class="blk"><div class="wrap">
+ <div class="grid3">
+  <div class="card"><span class="ico" aria-hidden="true">🏗️</span><h3>Per chi costruisce</h3><p>Imprese edili, posatori, serramentisti e professionisti con partita IVA.</p></div>
+  <div class="card"><span class="ico" aria-hidden="true">💶</span><h3>Condizioni riservate</h3><p>Prezzi dedicati alle partite IVA, pensati per chi lavora sui cantieri tutto l'anno.</p></div>
+  <div class="card"><span class="ico" aria-hidden="true">🚚</span><h3>Ritiro o consegna</h3><p>Ritiri in magazzino a Luisago (CO) oppure ti consegniamo in cantiere.</p></div>
+ </div>
+</div></section>
+<section class="blk" id="contatto"><div class="wrap narrow">
+ <p class="eyebrow">Lascia i tuoi dati</p>
+ <h2 class="ttl">Ti avvisiamo appena apriamo.</h2>
+ <p class="sub">Nessun impegno: ti chiamiamo per capire cosa ti serve e ti mandiamo le condizioni appena l'hub è operativo.</p>
+ <form class="frm" name="imprese" method="POST" data-netlify="true" netlify-honeypot="bot" id="fImp">
+  <input type="hidden" name="form-name" value="imprese">
+  <p hidden><label>Non compilare <input name="bot"></label></p>
+  <div class="g2">
+   <label>Ragione sociale<input name="ragione_sociale" required autocomplete="organization"></label>
+   <label>Partita IVA<input name="partita_iva" required inputmode="numeric" pattern="[0-9]{11}" title="11 cifre"></label>
+   <label>Nome e cognome<input name="referente" required autocomplete="name"></label>
+   <label>Telefono<input name="telefono" type="tel" required autocomplete="tel"></label>
+   <label>Email<input name="email" type="email" required autocomplete="email"></label>
+   <label>Provincia<input name="provincia" required maxlength="30"></label>
+  </div>
+  <label>Attività<select name="attivita" required><option value="">Scegli…</option><option>Impresa edile</option><option>Posatore</option><option>Serramentista / rivenditore</option><option>Progettista / studio tecnico</option><option>Altro</option></select></label>
+  <label>Cosa ti serve? <small>(facoltativo)</small><textarea name="messaggio" rows="4" placeholder="Es. 20 finestre in PVC per un condominio a Como, consegna a marzo"></textarea></label>
+  <label class="chk"><input type="checkbox" name="privacy" required> Acconsento al trattamento dei dati per essere ricontattato.</label>
+  <button class="btn" type="submit">Avvisatemi all'apertura</button>
+  <p class="ok" id="impOk" hidden role="status">Grazie! Ti contattiamo appena l'hub è operativo. Per qualsiasi cosa: 031 8130087.</p>
+ </form>
+</div></section>
+<script>
+document.getElementById('fImp').addEventListener('submit',async e=>{e.preventDefault();const f=e.target;if(!f.reportValidity())return;const b=f.querySelector('[type=submit]');b.disabled=true;b.textContent='Invio…';
+ let ok=false;try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});ok=r.ok}catch(_){}
+ const m=document.getElementById('impOk');m.hidden=false;m.textContent=ok?'Grazie! Ti contattiamo appena l\'hub è operativo. Per qualsiasi cosa: 031 8130087.':'Invio non riuscito: chiamaci allo 031 8130087 o scrivi a info@vivantechserramenti.com.';b.disabled=false;b.textContent='Avvisatemi all\'apertura';if(ok)f.reset()});
+</script>
+
+<footer class="foot"><div class="fw">
+ <div><a class="brand" href="../"><img src="../img/logo.png" alt=""><div><b>Vivantech</b><small>Serramenti · Luisago (CO)</small></div></a>
+ <p>Serramenti, persiane, tapparelle, zanzariere, pergole, tende da sole e vetrate panoramiche. Rilievo e posa inclusi.</p></div>
+ <nav aria-label="Pagine"><a href="../chi-siamo/">Chi siamo</a><a href="../cosa-facciamo/">Cosa facciamo</a><a href="../dove-siamo/">Dove siamo</a><a href="../imprese/">Imprese</a><a href="../tre-finestre/#priorita">Il tuo progetto</a><a href="../profili/">Schede tecniche</a></nav>
+ <address>Vivantech S.r.l.<br>via Milano 3, 22070 Luisago (CO)<br><a href="tel:+390318130087">031 8130087</a><br><a href="mailto:info@vivantechserramenti.com">info@vivantechserramenti.com</a><br>Lun–ven 9:00–13:00 · 14:30–18:30</address>
+</div><p class="legal">© 2026 Vivantech S.r.l. · P.IVA 10122750960</p></footer>
+</body>
+</html>
