@@ -10,6 +10,20 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;600;800&family=Playfair+Display:ital,wght@1,500&display=swap">
 <link rel="stylesheet" href="../css/vt.css">
 <link rel="stylesheet" href="../css/pagine.css">
+<style>
+.mat.has-v{padding-top:0;overflow:hidden}
+.mat .mv{display:block;width:calc(100% + 52px);margin:0 -26px 8px;aspect-ratio:4/3;object-fit:cover;object-position:center 40%;background:#cdb79c}
+.vids .wide{margin:30px 0 0;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#cdb79c}
+.vids .wide video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.vgrid figure{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--bg2);cursor:pointer}
+.vgrid video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#cdb79c}
+.vgrid figcaption{padding:14px 16px;font-size:13.5px;color:var(--soft)}
+.vgrid figcaption b{display:block;color:var(--fg);font-size:15px;margin-bottom:2px}
+.vnote{color:var(--muted);font-size:12.5px;margin:12px 0 0}
+@media(max-width:900px){.vgrid{grid-template-columns:1fr 1fr 1fr;gap:8px}.vgrid figcaption{padding:10px;font-size:11.5px}.vgrid figcaption b{font-size:12.5px}}
+@media(max-width:560px){.vgrid{grid-template-columns:1fr;max-width:340px;margin-inline:auto}}
+</style>
 
 </head>
 <body>
@@ -26,7 +40,8 @@
  <h2 class="ttl">Tre materiali, tre caratteri.</h2>
  <p class="sub">Ognuno ha un punto di forza. Ti aiutiamo a scegliere quello che fa per la tua casa.</p>
  <div class="grid3">
-  <article class="card mat">
+  <article class="card mat has-v">
+   <video class="mv" src="../video/p80-cover-alu.mp4" poster="../video/p80-cover-alu.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video Tecnoplast: finestra in PVC Sistema P80"></video>
    <span class="tag">PVC</span>
    <p class="claim">Calore, silenzio e nessuna manutenzione.</p>
    <ul><li>Fino a 7 camere e 3 guarnizioni</li><li>Isolamento acustico fino a 46 dB</li><li>Antieffrazione fino alla classe WK3</li></ul>
@@ -34,7 +49,8 @@
    <p class="for"><b>Per chi</b> vuole protezione e comfort con il miglior rapporto qualità-prezzo.</p>
    <a class="gh" href="../tre-finestre/#priorita">Guardala in 3D <i aria-hidden="true">→</i></a>
   </article>
-  <article class="card mat">
+  <article class="card mat has-v">
+   <video class="mv" src="../video/p70-evo.mp4" poster="../video/p70-evo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video Tecnoplast: finestra Sistema P70 EVO"></video>
    <span class="tag">Fibra di vetro</span>
    <p class="claim">La forza della fibra, la leggerezza di un profilo sottile.</p>
    <ul><li>Profilo rinforzato in ultrafibra</li><li>Isolamento acustico fino a 46 dB</li><li>Nodo centrale sottile: più vetro, più luce</li></ul>
@@ -49,6 +65,18 @@
   </article>
  </div>
  <p class="more">Vuoi i dettagli tecnici? <a class="gh" href="../profili/">Profili e schede tecniche <i aria-hidden="true">→</i></a></p>
+</div></section>
+<section class="blk vids" id="video"><div class="wrap">
+ <p class="eyebrow">Guarda da vicino</p>
+ <h2 class="ttl">Il profilo vero, nei minimi dettagli.</h2>
+ <p class="sub">Camere, rinforzi, guarnizioni e vetro: i video originali di Tecnoplast, il produttore italiano dei nostri serramenti in PVC.</p>
+ <figure class="wide"><video src="../video/pvc-profili.mp4" poster="../video/pvc-profili.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video Tecnoplast: i profili in PVC nei diversi colori"></video></figure>
+ <div class="vgrid">
+  <figure><video src="../video/p70-evo.mp4" poster="../video/p70-evo.jpg" muted loop playsinline preload="none" aria-label="Video Tecnoplast Sistema P70 EVO"></video><figcaption><b>Sistema P70 EVO</b>PVC con anima in fibra di vetro</figcaption></figure>
+  <figure><video src="../video/p80-cover-alu.mp4" poster="../video/p80-cover-alu.jpg" muted loop playsinline preload="none" aria-label="Video Tecnoplast Sistema P80 con copertina in alluminio"></video><figcaption><b>Sistema P80</b>con copertina esterna in alluminio</figcaption></figure>
+  <figure><video src="../video/p80-evo-slim.mp4" poster="../video/p80-evo-slim.jpg" muted loop playsinline preload="none" aria-label="Video Tecnoplast Sistema P80 EVO Slim"></video><figcaption><b>Sistema P80 EVO Slim</b>linee sottili, colore su misura</figcaption></figure>
+ </div>
+ <p class="vnote">Video originali Tecnoplast · tocca un video per avviarlo</p>
 </div></section>
 <section class="blk" id="altro"><div class="wrap">
  <p class="eyebrow">Non solo finestre</p>
@@ -73,5 +101,10 @@
  <nav aria-label="Pagine"><a href="../chi-siamo/">Chi siamo</a><a href="../cosa-facciamo/">Cosa facciamo</a><a href="../dove-siamo/">Dove siamo</a><a href="../imprese/">Imprese</a><a href="../tre-finestre/#priorita">Il tuo progetto</a><a href="../profili/">Schede tecniche</a></nav>
  <address>Vivantech S.r.l.<br>via Milano 3, 22070 Luisago (CO)<br><a href="tel:+390318130087">031 8130087</a><br><a href="mailto:info@vivantechserramenti.com">info@vivantechserramenti.com</a><br>Lun–ven 9:00–13:00 · 14:30–18:30</address>
 </div><p class="legal">© 2026 Vivantech S.r.l. · P.IVA 10122750960</p></footer>
+<script>
+/* i video verticali partono al tocco (o quando entrano nello schermo su telefono) e uno alla volta */
+document.querySelectorAll('.vgrid figure').forEach(f=>{const v=f.querySelector('video');f.addEventListener('click',()=>{document.querySelectorAll('.vgrid video').forEach(o=>{if(o!==v)o.pause()});v.paused?v.play():v.pause()})});
+if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(v.closest('.vgrid'))return;e.isIntersecting?v.play().catch(()=>{}):v.pause()}),{threshold:.25});document.querySelectorAll('video[autoplay]').forEach(v=>io.observe(v))}
+</script>
 </body>
 </html>

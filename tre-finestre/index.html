@@ -25,6 +25,15 @@ body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);overf
 .pills .pill{appearance:none;border:1px solid #2c4a63;background:#0f2433;color:var(--fg);border-radius:999px;padding:4px 10px;font:600 11.5px var(--body);cursor:pointer}
 .pills .pill[aria-pressed="true"]{border-color:var(--accent);background:rgba(95,179,217,.12)}
 .cfgNote{margin:2px 0 0;font-size:11px;color:#8d97a6;line-height:1.4}
+/* ---------- video originali Tecnoplast ---------- */
+.vidlink{appearance:none;display:flex;align-items:center;gap:8px;width:100%;margin-top:10px;border:1px solid rgba(95,179,217,.45);background:rgba(95,179,217,.1);color:var(--fg);border-radius:12px;padding:10px 12px;font:700 13px var(--body);cursor:pointer;text-align:left}
+.vidlink:hover{background:rgba(95,179,217,.18)}
+#vbox[hidden]{display:none}
+#vbox{position:fixed;inset:0;z-index:80;display:grid;place-items:center;background:rgba(6,14,20,.86);backdrop-filter:blur(6px);padding:16px}
+#vbox figure{margin:0;position:relative;max-height:92vh;display:flex;flex-direction:column;align-items:center;gap:8px}
+#vbox video{max-height:84vh;max-width:min(92vw,520px);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.6);background:#cdb79c}
+#vbox figcaption{color:#c9d4dc;font-size:12.5px;letter-spacing:.06em}
+#vbox .x{position:absolute;top:-6px;right:-6px;width:40px;height:40px;border-radius:50%;border:0;background:#f3f1ea;color:#0c1f2b;font:800 20px/1 var(--body);cursor:pointer}
 /* ---------- prenotazione consulenza + QR ---------- */
 .ben{margin:12px 0 4px;padding:10px 12px;border-left:3px solid var(--accent2);background:rgba(79,174,152,.07);border-radius:0 10px 10px 0;font-size:13.5px;line-height:1.5;color:#e6edf3}
 .ben b{color:var(--accent2);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:11px;display:block;margin-bottom:2px}
@@ -254,6 +263,7 @@ body.busy #colors{opacity:0;pointer-events:none}
   <p class="cfgNote">Tonalità a schermo indicative: servono per immaginare l’abbinamento. I colori veri li scegli sui campioni.</p>
  </div>
  <div class="btns"><button type="button" class="cta" id="bBook">Prenota la consulenza gratuita</button><button type="button" class="ghost" id="bSheet">Scheda tecnica</button></div>
+ <button type="button" class="vidlink" id="bVid" hidden>▶ Guarda il video originale Tecnoplast</button>
  <button type="button" class="qrlink" id="bQR">🎁 Il regalo: provala sulla foto di casa tua</button>
 </div>
 <button type="button" class="ghost" id="close">✕ Chiudi</button>
@@ -742,8 +752,13 @@ function showModel(k,instant){curM=cur.models[k];if(typeof updBen==='function')u
  [...document.getElementById('iTabs').children].forEach((b,j)=>b.setAttribute('aria-selected',j===k?'true':'false'));
  const im=document.getElementById('iImg'),apply=()=>{document.getElementById('prof').hidden=!curM.img;if(curM.img)im.src='../img/'+curM.img;im.alt=(curM.photo?'Foto ':curM.sez?'Sezione del nodo centrale ':'Profilo ')+curM.model;im.classList.toggle('photo',!!curM.photo);
   {const i2=document.getElementById('iImg2'),pc=document.getElementById('pcap');i2.hidden=!curM.img2;pc.hidden=!curM.caps;document.getElementById('prof').classList.toggle('duo',!!curM.img2);if(curM.img2){i2.src='../img/'+curM.img2;i2.alt='Profilo '+curM.model+' '+(curM.caps?curM.caps[1]:'')}if(curM.caps){document.getElementById('iCap1').textContent=curM.caps[0];document.getElementById('iCap2').textContent=curM.caps[1]}}document.getElementById('iName').innerHTML=curM.model+(curM.sub?` <small>${curM.sub}</small>`:'');document.getElementById('iHl').hidden=!curM.hl;document.getElementById('iHl').textContent=curM.hl||'';document.getElementById('iList').innerHTML=curM.pts.map(p=>`<li>${p}</li>`).join('');
-  document.getElementById('bSheet').hidden=!curM.sheet;requestAnimationFrame(()=>im.classList.remove('sw'))};
+  document.getElementById('bSheet').hidden=!curM.sheet;document.getElementById('bVid').hidden=!VIDEO[cur.k];requestAnimationFrame(()=>im.classList.remove('sw'))};
  if(instant)apply();else{im.classList.add('sw');setTimeout(apply,280)}}
+const VIDEO={pvc:{f:'p80-cover-alu',t:'Tecnoplast Sistema P80'},fib:{f:'p70-evo',t:'Tecnoplast Sistema P70 EVO'}};
+{const vb=document.createElement('div');vb.id='vbox';vb.hidden=true;vb.setAttribute('role','dialog');vb.setAttribute('aria-label','Video del serramento');
+ vb.innerHTML='<figure><video controls playsinline muted loop preload="none"></video><figcaption></figcaption><button type="button" class="x" aria-label="Chiudi">×</button></figure>';document.body.appendChild(vb);
+ const v=vb.querySelector('video'),close=()=>{v.pause();vb.hidden=true};vb.querySelector('.x').onclick=close;vb.addEventListener('click',e=>{if(e.target===vb)close()});addEventListener('keydown',e=>{if(e.key==='Escape'&&!vb.hidden)close()});
+ document.getElementById('bVid').addEventListener('click',()=>{const x=VIDEO[cur&&cur.k];if(!x)return;v.poster='../video/'+x.f+'.jpg';v.src='../video/'+x.f+'.mp4';vb.querySelector('figcaption').textContent=x.t+' · video originale Tecnoplast';vb.hidden=false;v.play().catch(()=>{})})}
 document.getElementById('bSheet').addEventListener('click',()=>{if(!curM||!curM.sheet)return;document.getElementById('sTitle').textContent='Scheda tecnica · '+curM.model;const sh=Array.isArray(curM.sheet)?curM.sheet:[[curM.sheet,'']];const b=document.getElementById('sBody');b.classList.toggle('two',sh.length>1);b.innerHTML=sh.map(([f,c])=>`<figure><img src="../img/${f}" alt="Scheda tecnica ${curM.model}${c?' · '+c:''}">${c?`<figcaption>${c}</figcaption>`:''}</figure>`).join('');document.getElementById('sheet').hidden=false;document.getElementById('sClose').focus()});
 document.getElementById('sClose').addEventListener('click',()=>{document.getElementById('sheet').hidden=true});
 /* ---------- anteprima del regalo: la finestra configurata, vista frontale ---------- */
