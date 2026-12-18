@@ -3,167 +3,197 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Vivantech · Serramenti su misura a Luisago (CO)</title>
-<meta name="description" content="Serramenti in PVC, fibra di vetro e alluminio con rilievo e posa. Trova la finestra perfetta per la tua casa o vieni a trovarci nello showroom di Luisago (CO).">
-<meta name="theme-color" content="#0c1f2b">
+<title>Serramenti e infissi su misura a Luisago (Como) | Vivantech</title>
+<meta name="description" content="Finestre in PVC e fibra di vetro, persiane, tapparelle, zanzariere, vetrate panoramiche, pergole e tende da sole tra Como, Varese e Milano. Consulenza e sopralluogo gratuiti, posa certificata UNI 11673.">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;600;800&family=Playfair+Display:ital,wght@1,500&display=swap">
-<link rel="stylesheet" href="css/vt.css">
-<link rel="stylesheet" href="css/pagine.css">
-<link rel="prefetch" href="tre-finestre/">
-<style>
-/* ---------- HOME: un bivio, due binari ---------- */
-.hero{position:relative;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;
- padding:calc(96px + env(safe-area-inset-top,0px)) 20px 40px;overflow:hidden;isolation:isolate}
-/* lo sfondo: il lago, con una "respirazione" lentissima */
-.bg{position:absolute;inset:-4%;z-index:-2;background:url(img/vista-lago.jpg) center 68%/cover no-repeat;animation:breathe 38s ease-in-out infinite alternate;filter:saturate(1.05)}
-@keyframes breathe{from{transform:scale(1)}to{transform:scale(1.08) translateY(-1.5%)}}
-/* velo scuro: il testo resta leggibile, il lago resta protagonista in alto */
-.veil{position:absolute;inset:0;z-index:-1;background:
- radial-gradient(90% 60% at 50% 0%,rgba(12,31,43,0),rgba(12,31,43,.35) 60%),
- linear-gradient(180deg,rgba(12,31,43,.35) 0%,rgba(12,31,43,.2) 30%,rgba(12,31,43,.55) 62%,rgba(12,31,43,.92) 90%,#0c1f2b 100%)}
-/* lama di luce che attraversa piano la scena */
-.glow{position:absolute;z-index:-1;top:-30%;left:-20%;width:60%;height:160%;background:linear-gradient(100deg,transparent,rgba(190,240,255,.10),transparent);
- transform:rotate(12deg);animation:sweep 14s ease-in-out infinite;pointer-events:none}
-@keyframes sweep{0%{transform:translateX(-30%) rotate(12deg);opacity:0}25%{opacity:1}60%{opacity:.6}100%{transform:translateX(230%) rotate(12deg);opacity:0}}
-
-.wrap{width:min(1120px,100%);margin:0 auto}
-.head{max-width:720px;margin-bottom:clamp(26px,5vh,48px)}
-.head .ttl{text-shadow:0 4px 30px rgba(0,0,0,.5);font:italic 500 clamp(28px,4.5vw,52px)/1.14 'Playfair Display',Georgia,serif;letter-spacing:0}
-/* Made in Italy in evidenza, con il tricolore */
-.head .eyebrow{display:inline-flex;align-items:center;gap:12px;font:800 clamp(13px,1.5vw,16px)/1 var(--body);letter-spacing:.28em;color:#bfe8dc;
- margin-bottom:16px;padding:8px 16px 8px 12px;border-radius:999px;background:rgba(5,10,14,.55);border:1px solid rgba(79,174,152,.4);
- backdrop-filter:blur(6px);text-shadow:0 0 14px rgba(79,174,152,.45)}
-.head .eyebrow::before{content:"";width:30px;height:4px;border-radius:2px;flex:none;
- background:linear-gradient(90deg,#1f9d55 0 33.3%,#f4f5f0 33.3% 66.6%,#d6343a 66.6%)}
-
-/* i due binari */
-.tracks{display:grid;grid-template-columns:1.35fr 1fr;gap:18px;align-items:stretch}
-.track{position:relative;border-radius:22px;padding:clamp(22px,3vw,34px);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
- opacity:0;transform:translateY(18px);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
-.track h2{font:400 clamp(19px,2.3vw,26px)/1.3 var(--display);letter-spacing:.03em;margin:0 0 10px}
-.track p{margin:0;color:#c6cfdb}
-@keyframes rise{to{opacity:1;transform:none}}
-
-/* BINARIO B: l'esperienza (azione primaria, la più luminosa) */
-.tB{z-index:1;background:linear-gradient(160deg,rgba(12,40,56,.9),rgba(6,16,24,.92));border:1.5px solid rgba(95,179,217,.85);
- box-shadow:0 0 0 1px rgba(95,179,217,.15),0 30px 90px -30px rgba(95,179,217,.55);animation-delay:.15s}
-.tB::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;
- background:linear-gradient(120deg,rgba(95,179,217,.9),rgba(79,174,152,.2) 40%,rgba(95,179,217,0) 60%,rgba(79,174,152,.8));
- -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.8}
-.tB .btn{margin-top:14px;font-size:15px;padding:18px 26px}
-.tB{animation:rise .9s cubic-bezier(.2,.8,.2,1) .15s forwards,halo 4.5s ease-in-out 1.2s infinite}
-@keyframes halo{0%,100%{box-shadow:0 0 0 1px rgba(95,179,217,.25),0 0 40px -6px rgba(95,179,217,.55),0 30px 90px -30px rgba(95,179,217,.6)}
- 50%{box-shadow:0 0 0 1px rgba(95,179,217,.45),0 0 70px -4px rgba(95,179,217,.8),0 30px 110px -26px rgba(95,179,217,.75)}}
-/* rassicurazione subito sopra il pulsante */
-.tB .proof{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:22px;font-size:13.5px;color:#e8f6fb}
-.proof .ok{flex:none;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(79,174,152,.16);border:1px solid rgba(79,174,152,.6);color:var(--accent2);font-size:12px;font-weight:800}
-.tB .proof span:last-child{flex:1;min-width:0}
-.proof b{font-weight:800;color:#fff}
-.tB{display:flex;flex-direction:column}.tB .gift{margin-top:auto;padding-top:18px}
-@media(max-width:860px){.tB .gift{margin-top:14px;padding-top:0}}
-.steps{list-style:none;display:flex;flex-wrap:wrap;gap:6px 6px;padding:0;margin:20px 0 0;counter-reset:s}
-.steps li{counter-increment:s;display:flex;align-items:center;gap:8px;font:700 13.5px/1 var(--body);letter-spacing:.01em;color:#fff;
- background:rgba(4,18,26,.92);border:1px solid rgba(95,179,217,.45);border-radius:999px;padding:6px 13px 6px 6px;
- -webkit-font-smoothing:antialiased;text-shadow:0 1px 1px rgba(0,0,0,.6)}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--accent);color:#03202a;font-weight:800;font-size:12px;text-shadow:none}
-.gift{display:flex;gap:10px;align-items:flex-start;margin-top:18px;font-size:13.5px;color:#cfe9f2}
-.gift i{font-style:normal;font-size:20px;line-height:1}
-.micro{display:block;margin-top:10px;font-size:12px;color:var(--muted)}
-
-/* BINARIO A: la scoperta (secondario, calmo) */
-.tA{background:rgba(6,8,12,.5);border:1px solid rgba(255,255,255,.09);animation-delay:.3s;display:flex;flex-direction:column}
-.links{display:grid;gap:10px;margin-top:20px}
-.tA h2{font-size:clamp(17px,1.9vw,21px);color:#e3e8ef}
-.tA h2+p{color:#aeb8c5;font-size:14.5px}
-.tA .eyebrow{color:#8fa0b3}
-.links .gh{justify-content:space-between;padding:12px 16px;border-radius:14px;font-size:14px;font-weight:600;border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.02);backdrop-filter:none}
-@media(min-width:861px){.tA{margin-block:18px}}
-.links .gh span{display:flex;align-items:center;gap:12px}
-.links .gh em{font-style:normal;font-size:18px}
-.where{margin-top:auto;padding-top:18px;font-size:12.5px;color:var(--muted)}
-
-.scroll{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);opacity:.7}
-
-/* barra della fiducia: numeri brevi, sotto la scelta (non distraggono dal bivio) */
-.trust{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;margin:26px 0 0;padding:16px 0 0;border-top:1px solid rgba(255,255,255,.1);
- font-size:13px;color:#aab4c2;opacity:0;animation:rise .9s .5s forwards}
-.trust b{color:#fff;font-weight:800;margin-right:4px}
-/* marchio più evidente nella Home */
-.home .top{padding-top:calc(16px + env(safe-area-inset-top,0px))}
-.home .top .brand{gap:16px}
-.home .top .brand img{width:96px;filter:drop-shadow(0 0 18px rgba(95,179,217,.55)) drop-shadow(0 6px 14px rgba(0,0,0,.6))}
-.home .top .brand b{font-size:clamp(24px,3.4vw,40px);letter-spacing:.3em;filter:drop-shadow(0 0 14px rgba(95,179,217,.45)) drop-shadow(0 2px 6px rgba(0,0,0,.7))}
-.home .top .brand small{font-size:11.5px;color:#c6cfdb;letter-spacing:.24em}
-.home .hero{padding-top:calc(140px + env(safe-area-inset-top,0px))}
-@media(max-width:640px){.home .top .brand{gap:10px}.home .top .brand img{width:60px}.home .top .brand b{font-size:19px;letter-spacing:.17em}.home .tel{font-size:12px;padding:6px 10px}.home .hero{padding-top:calc(108px + env(safe-area-inset-top,0px))}}
-@media(max-width:860px){
- .trust{justify-content:flex-start;gap:8px 18px}
- .tracks{grid-template-columns:1fr}
- .hero{justify-content:flex-start}
- .head{margin-bottom:22px}
-}
-</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Manrope:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;1,500&display=swap">
+<link rel="stylesheet" href="css/sito.css">
+<link rel="preload" as="image" href="img/vista-lago.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Vivantech S.r.l.","description":"Serramenti, persiane, tapparelle, zanzariere, vetrate panoramiche, pergole e tende da sole su misura, con rilievo e posa.","telephone":"+39 031 8130087","email":"info@vivantechserramenti.com","vatID":"IT10122750960","address":{"@type":"PostalAddress","streetAddress":"Via Milano 3","postalCode":"22070","addressLocality":"Luisago","addressRegion":"CO","addressCountry":"IT"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"14:30","closes":"18:30"}],"areaServed":["Como","Varese","Lecco","Milano","Novara","Pavia"]}</script>
 </head>
-<body class="home">
-<header class="top">
- <a class="brand" href="./"><img src="img/logo.png" alt="Logo Vivantech"><div><b>Vivantech</b><small>Serramenti · Luisago (CO)</small></div></a>
- <nav class="nav" aria-label="Menu principale"><a href="chi-siamo/">Chi siamo</a><a href="cosa-facciamo/">Cosa facciamo</a><a href="dove-siamo/">Dove siamo</a><a href="imprese/">Imprese</a></nav>
- <div class="acts"><a class="tel" href="tel:+390318130087" aria-label="Chiama 031 8130087"><span class="tn">031 8130087</span><span class="ti" aria-hidden="true">✆</span></a><a class="cta" href="tre-finestre/#priorita">Il tuo progetto</a>
- <details class="menu"><summary aria-label="Apri il menu"><span></span><span></span><span></span></summary><div class="drop"><a href="chi-siamo/">Chi siamo</a><a href="cosa-facciamo/">Cosa facciamo</a><a href="dove-siamo/">Dove siamo</a><a href="imprese/">Imprese</a><a class="btn" href="tre-finestre/#priorita">Inizia il tuo progetto</a><a class="gh" href="tel:+390318130087">Chiama 031 8130087</a></div></details></div>
-</header>
+<body>
+<header class="top"><div class="in">
+ <a class="brand" href="./"><img src="img/logo.png" alt="Logo Vivantech" width="52" height="52"><div><b>Vivantech</b><small>Serramenti · Luisago (CO)</small></div></a>
+ <nav class="nav" aria-label="Menu principale"><a href="chi-siamo/">Chi siamo</a><a href="cosa-facciamo/">Cosa facciamo</a><a href="tre-finestre/#priorita">Configuratore 3D</a><a href="dove-siamo/">Dove siamo</a><a href="imprese/">Imprese</a></nav>
+ <div class="acts"><a class="tel" href="tel:+390318130087" aria-label="Chiama 031 8130087"><span aria-hidden="true">✆</span><span class="tn">031 8130087</span></a><a class="btn" href="#prenota">Prenota consulenza</a>
+ <details class="menu"><summary aria-label="Apri il menu"><span></span><span></span><span></span></summary><div class="drop"><a href="chi-siamo/">Chi siamo</a><a href="cosa-facciamo/">Cosa facciamo</a><a href="tre-finestre/#priorita">Configuratore 3D</a><a href="dove-siamo/">Dove siamo</a><a href="imprese/">Imprese</a><a class="btn" href="#prenota">Prenota la consulenza gratuita</a><a class="gh" href="tel:+390318130087">Chiama 031 8130087</a></div></details></div>
+</div></header>
+<main>
+<!-- 1 · APERTURA -->
+<section class="hero"><div class="wrap">
+ <p class="eyebrow">Made in Italy · Su misura</p>
+ <h1>Finestre e schermature su misura tra Como, Varese e Milano</h1>
+ <p class="lead">La tua casa, finalmente come la immagini.</p>
+ <p class="sub">Rilievo, posa certificata e consulenza gratuita: a casa tua o nel nostro showroom di Luisago (CO).</p>
+ <div class="row on-dark"><a class="btn" href="#prenota">Prenota la consulenza gratuita</a><a class="gh" href="tel:+390318130087">✆ Chiama 031 8130087</a></div>
+ <ul class="badges" aria-label="Perché sceglierci">
+  <li>Prodotti italiani</li><li>Garanzia 10 anni</li><li>Posa UNI 11673</li><li>Consulenza gratuita</li>
+ </ul>
+</div></section>
 
-<main class="hero">
- <div class="bg" aria-hidden="true"></div><div class="veil" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>
- <div class="wrap">
-  <div class="head">
-   <p class="eyebrow">Made in Italy · Su misura</p>
-   <h1 class="ttl">La tua casa, finalmente come la immagini.</h1>
-   <p class="sub">Più luce al mattino, silenzio la sera, la serenità di sapere che sei protetto. Scegli da dove vuoi partire.</p>
-  </div>
-
-  <div class="tracks">
-   <!-- BINARIO B · L'ESPERIENZA (azione principale) -->
-   <section class="track tB" aria-labelledby="tBt">
-    <p class="eyebrow">Il tuo progetto · pochi minuti</p>
-    <h2 id="tBt">Trova la finestra perfetta per te</h2>
-    <p>Rispondi a una sola domanda, scegli colori e maniglia e ricevi tre soluzioni pensate per la tua casa.</p>
-    <ol class="steps" aria-label="Le tappe">
-     <li>La tua priorità</li><li>Il tuo stile</li><li>Tre soluzioni</li><li>Il tuo regalo</li>
-    </ol>
-    <p class="proof"><span class="ok" aria-hidden="true">✓</span><span><b>Oltre 10 anni</b> nelle case della Lombardia · <b>garanzia 10 anni</b></span></p>
-    <a class="btn" href="tre-finestre/#priorita">Inizia il tuo progetto <span aria-hidden="true">→</span></a>
-    <span class="micro">Gratis e senza impegno. Nessun dato richiesto per iniziare.</span>
-    <p class="gift"><i aria-hidden="true">🎁</i><span>Alla fine ti aspetta un regalo: vedere la tua nuova finestra sulla foto di casa tua.</span></p>
-   </section>
-
-   <!-- BINARIO A · LA SCOPERTA -->
-   <section class="track tA" aria-labelledby="tAt">
-    <p class="eyebrow">Scopri Vivantech</p>
-    <h2 id="tAt">Prima vuoi conoscerci?</h2>
-    <p>Chi siamo, con cosa costruiamo le nostre finestre e dove puoi toccarle con mano.</p>
-    <nav class="links" aria-label="Scopri Vivantech">
-     <a class="gh" href="chi-siamo/"><span><em aria-hidden="true">✦</em>Chi siamo</span><i aria-hidden="true">→</i></a>
-     <a class="gh" href="cosa-facciamo/"><span><em aria-hidden="true">◫</em>Cosa facciamo</span><i aria-hidden="true">→</i></a>
-     <a class="gh" href="dove-siamo/"><span><em aria-hidden="true">⌖</em>Dove siamo</span><i aria-hidden="true">→</i></a>
-    </nav>
-    <p class="where">Showroom: via Milano 3, Luisago (CO) · 031 8130087</p>
-   </section>
-  </div>
-  <ul class="trust" aria-label="Perché fidarti">
-   <li><b>10+</b> anni di esperienza</li>
-   <li><b>10 anni</b> di garanzia sui lavori</li>
-   <li><b>Posa certificata</b> UNI 11673</li>
-   <li><b>Consulenza</b> e sopralluogo gratuiti</li>
-  </ul>
+<!-- 2 · FIDUCIA -->
+<section class="blk"><div class="wrap">
+ <p class="eyebrow">Perché fidarti</p>
+ <h2 class="ttl">Da oltre dieci anni nelle case della Lombardia.</h2>
+ <p class="sub">Non siamo un call center: siamo uno showroom con persone vere, a Luisago. Ti seguiamo dalla prima visita all'ultima vite.</p>
+ <div class="trust">
+  <div class="tile"><b>10+ anni</b><span>di lavori tra Como, Varese, Lecco e Milano</span></div>
+  <div class="tile"><b>10 anni</b><span>di garanzia sui lavori, con assistenza anche dopo</span></div>
+  <div class="tile"><b>UNI 11673</b><span>posa certificata: niente spifferi, ponti termici o condensa</span></div>
+  <div class="tile"><b>Showroom</b><span>a Luisago (CO): vieni a toccare le finestre con mano</span></div>
  </div>
+ <!-- SPAZIO RECENSIONI GOOGLE: da attivare con il link alla scheda Google e 3–5 recensioni reali -->
+</div></section>
+
+<!-- 3 · COME LAVORIAMO -->
+<section class="blk alt" id="come"><div class="wrap">
+ <p class="eyebrow">Come lavoriamo</p>
+ <h2 class="ttl">Tre passi, senza perdite di tempo.</h2>
+ <ol class="steps3">
+  <li><h3>Consulenza gratuita</h3><p>In showroom o a casa tua: capiamo cosa ti serve e ti mostriamo tre soluzioni, dalla più semplice alla migliore. Senza impegno.</p></li>
+  <li><h3>Rilievo e preventivo chiaro</h3><p>Prendiamo le misure esatte, verifichiamo la muratura e le detrazioni fiscali. Tutto scritto nero su bianco prima di firmare.</p></li>
+  <li><h3>Posa certificata</h3><p>La nostra squadra posa secondo la norma UNI 11673. Garanzia 10 anni e assistenza anche dopo l'installazione.</p></li>
+ </ol>
+ <div class="row"><a class="btn" href="#prenota">Prenota la consulenza gratuita</a></div>
+</div></section>
+
+<!-- 4 · CONFIGURATORE 3D + REGALO -->
+<section class="blk dark" id="configuratore"><div class="wrap cfg">
+ <div>
+  <p class="eyebrow">Configuratore 3D</p>
+  <h2 class="ttl">Prova la tua finestra in 2 minuti.</h2>
+  <p class="sub">Un percorso guidato che ti aiuta a capire cosa ti serve davvero, prima ancora di incontrarci.</p>
+  <ol>
+   <li><b>La tua priorità</b>: sicurezza, luce o silenzio.</li>
+   <li><b>Il tuo stile</b>: materiale, colore interno ed esterno, maniglia.</li>
+   <li><b>Tre soluzioni</b> su misura per te, dalla base alla migliore.</li>
+  </ol>
+  <div class="gift"><i aria-hidden="true">🎁</i><div><b>Il regalo dell'appuntamento.</b> In showroom o alla visita a casa ti consegniamo un QR personale: con il telefono vedi la tua nuova finestra sulla foto di casa tua.</div></div>
+  <div class="row on-dark"><a class="btn" href="tre-finestre/#priorita">Prova il configuratore 3D</a><a class="gh" href="#prenota">Prenota e sblocca il regalo</a></div>
+ </div>
+ <figure class="shot" style="margin:0"><img src="img/regalo-anteprima.jpg" alt="Anteprima: una finestra Vivantech appoggiata sulla foto di una casa" loading="lazy"><span>Esempio di prova sulla foto di casa</span></figure>
+</div></section>
+
+<!-- 5 · PRODOTTI -->
+<section class="blk" id="prodotti"><div class="wrap">
+ <p class="eyebrow">Cosa facciamo</p>
+ <h2 class="ttl">Serramenti su misura, con il profilo vero.</h2>
+ <p class="sub">Lavoriamo con Tecnoplast, produttore italiano: qui vedi i loro profili nei minimi dettagli.</p>
+ <div class="grid3">
+  <article class="card mat">
+   <video class="mv" src="video/p80-cover-alu.mp4" poster="video/p80-cover-alu.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video Tecnoplast: finestra in PVC Sistema P80"></video>
+   <span class="tag">PVC</span>
+   <p class="claim">Calore, silenzio e nessuna manutenzione.</p>
+   <ul><li>Fino a 7 camere e 3 guarnizioni</li><li>Isolamento acustico fino a 46 dB</li><li>Antieffrazione fino alla classe WK3</li></ul>
+   <a class="gh" href="cosa-facciamo/#serramenti">Scopri il PVC →</a>
+  </article>
+  <article class="card mat">
+   <video class="mv" src="video/p70-evo.mp4" poster="video/p70-evo.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video Tecnoplast: finestra Sistema P70 EVO"></video>
+   <span class="tag">PVC e fibra di vetro</span>
+   <p class="claim">La forza della fibra, la leggerezza di un profilo sottile.</p>
+   <ul><li>Profilo rinforzato in fibra di vetro</li><li>Isolamento acustico fino a 46 dB</li><li>Nodo centrale sottile: più vetro, più luce</li></ul>
+   <a class="gh" href="cosa-facciamo/#serramenti">Scopri la fibra →</a>
+  </article>
+  <article class="card mat">
+   <div class="ph0">In arrivo</div>
+   <span class="tag">Alluminio</span>
+   <p class="claim">Il nuovo profilo in alluminio sarà presto disponibile.</p>
+   <ul><li>Chiedi in showroom per saperne di più</li></ul>
+  </article>
+ </div>
+ <h3 class="sub2">Non solo finestre</h3>
+ <div class="prods">
+  <div class="prod"><span class="pi" aria-hidden="true">▥</span><div><h3>Persiane</h3><p>Ombra e protezione con il fascino della facciata italiana.</p></div></div>
+  <div class="prod"><span class="pi" aria-hidden="true">☰</span><div><h3>Tapparelle</h3><p>In PVC o alluminio: buio quando serve e più sicurezza.</p></div></div>
+  <div class="prod"><span class="pi" aria-hidden="true">▦</span><div><h3>Zanzariere</h3><p>A rullo, plissé o a battente: aria fresca, niente insetti.</p></div></div>
+  <div class="prod"><span class="pi" aria-hidden="true">◫</span><div><h3>Vetrate panoramiche</h3><p>Chiudi balcone o terrazza e vivili tutto l'anno.</p></div></div>
+  <div class="prod"><span class="pi" aria-hidden="true">⌂</span><div><h3>Pergole</h3><p>Uno spazio all'aperto protetto da sole e pioggia.</p></div></div>
+  <div class="prod"><span class="pi" aria-hidden="true">◠</span><div><h3>Tende da sole</h3><p>Fresco e ombra sul terrazzo, con stile.</p></div></div>
+ </div>
+ <div class="row"><a class="btn" href="#prenota">Prenota la consulenza gratuita</a><a class="gh" href="cosa-facciamo/">Tutti i prodotti</a></div>
+</div></section>
+
+<!-- 6 · LAVORI REALIZZATI: da attivare quando arrivano 3–6 foto di lavori finiti -->
+
+<!-- 7 · SHOWROOM -->
+<section class="blk alt" id="showroom"><div class="wrap">
+ <p class="eyebrow">Dove siamo</p>
+ <h2 class="ttl">Vieni a toccarle con mano.</h2>
+ <p class="sub">Nello showroom apri le finestre, senti il peso dell'anta e confronti i colori veri. Oppure veniamo noi da te: il sopralluogo è gratuito.</p>
+ <div class="two">
+  <div class="card">
+   <p class="addr"><b>Showroom Vivantech</b>via Milano 3<br>22070 Luisago (CO)</p>
+   <p class="muted">Lunedì–venerdì 9:00–13:00 · 14:30–18:30</p>
+   <div class="row" style="margin-top:12px">
+    <a class="gh" href="https://www.google.com/maps/search/?api=1&amp;query=Vivantech+via+Milano+3+Luisago+CO" target="_blank" rel="noopener">Indicazioni ↗</a>
+    <a class="gh" href="tel:+390318130087">Chiama</a>
+   </div>
+   <h3 style="margin-top:18px">Porta due foto della tua finestra</h3>
+   <div class="photos">
+    <div class="ph"><svg viewBox="0 0 100 64" aria-hidden="true"><rect x="28" y="4" width="44" height="56" fill="none" stroke="currentColor" stroke-width="2.5"/><line x1="50" y1="4" x2="50" y2="60" stroke="currentColor" stroke-width="2.5"/></svg><b>1 · Frontale</b>Finestra chiusa, dritta davanti a te.</div>
+    <div class="ph"><svg viewBox="0 0 100 64" aria-hidden="true"><rect x="22" y="4" width="44" height="56" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M66 4 L86 12 L86 52 L66 60" fill="none" stroke="currentColor" stroke-width="2.5"/></svg><b>2 · Laterale</b>Anta aperta, per vedere la mazzetta.</div>
+   </div>
+   <div class="row"><a class="btn" href="#prenota">Fissa la visita in showroom</a></div>
+  </div>
+  <div class="map"><iframe title="Mappa: Vivantech, via Milano 3, Luisago (CO)" src="https://www.google.com/maps?q=via+Milano+3,+22070+Luisago+CO&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+ </div>
+</div></section>
+
+<!-- 8 · IMPRESE -->
+<section class="blk" style="padding-block:44px"><div class="wrap">
+ <div class="b2b"><div><h2>Sei un'impresa edile o un professionista?</h2><p>Stiamo aprendo Vivantech Hub Como, la fornitura di serramenti dedicata alle partite IVA.</p></div><a class="gh" href="imprese/">Vai alla pagina Imprese →</a></div>
+</div></section>
+
+<!-- 9 · DOMANDE FREQUENTI + MODULO -->
+<section class="blk alt" id="prenota"><div class="wrap fq">
+ <div>
+  <p class="eyebrow">Domande frequenti</p>
+  <h2 class="ttl">Prima di prenotare.</h2>
+  <div class="faq">
+   <details><summary>La consulenza costa qualcosa?</summary><p>No. Consulenza e sopralluogo sono gratuiti e senza impegno: decidi tu se e quando procedere.</p></details>
+   <details><summary>Perché non pubblicate i prezzi?</summary><p>Ogni finestra è su misura: misure, vetro, colori, accessori e posa cambiano il prezzo. Al sopralluogo ti diamo un preventivo scritto e dettagliato, voce per voce.</p></details>
+   <details><summary>In quali zone lavorate?</summary><p>Nelle province di Como, Varese e Lecco, nel nord di Milano, a Novara e nel nord della provincia di Pavia. Se sei appena fuori zona, chiamaci.</p></details>
+   <details><summary>Mi aiutate con le detrazioni fiscali?</summary><p>Sì: ti diciamo cosa serve per il tuo caso e ti seguiamo nelle pratiche.</p></details>
+   <details><summary>Cosa succede dopo che lascio i miei dati?</summary><p>Ti richiamiamo per fissare giorno e orario, in showroom o a casa tua. Se cambi idea, basta dircelo.</p></details>
+  </div>
+ </div>
+ <form class="frm" name="consulenza-home" method="POST" data-netlify="true" netlify-honeypot="bot" id="fHome">
+  <h2>Prenota la consulenza gratuita</h2>
+  <input type="hidden" name="form-name" value="consulenza-home">
+  <p hidden><label>Non compilare <input name="bot"></label></p>
+  <label>Nome e cognome<input name="nome" required autocomplete="name"></label>
+  <div class="g2">
+   <label>Telefono<input name="telefono" type="tel" required autocomplete="tel" inputmode="tel"></label>
+   <label>Comune<input name="comune" required autocomplete="address-level2"></label>
+  </div>
+  <fieldset class="choice"><legend>Dove preferisci?</legend>
+   <label><input type="radio" name="dove" value="A casa mia" checked> A casa mia</label>
+   <label><input type="radio" name="dove" value="In showroom a Luisago"> In showroom</label>
+  </fieldset>
+  <label>Cosa ti serve? <small>(facoltativo)</small><textarea name="nota" rows="3" placeholder="Es. 6 finestre e le tapparelle"></textarea></label>
+  <label class="chk"><input type="checkbox" name="privacy" required> Acconsento al trattamento dei dati per essere ricontattato.</label>
+  <button class="btn" type="submit">Prenota la consulenza gratuita</button>
+  <p class="small" style="text-align:center;margin:0">Nessun impegno · Ti richiamiamo per confermare l'orario.</p>
+  <p class="ok" id="homeOk" hidden role="status"></p>
+ </form>
+</div></section>
 </main>
+<script>
+document.getElementById('fHome').addEventListener('submit',async e=>{e.preventDefault();const f=e.target;if(!f.reportValidity())return;const b=f.querySelector('[type=submit]');b.disabled=true;b.textContent='Invio in corso…';
+ let ok=false;try{const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});ok=r.ok}catch(_){}
+ const m=document.getElementById('homeOk');m.hidden=false;m.textContent=ok?'Grazie! Ti richiamiamo entro un giorno lavorativo per fissare l’orario.':'Invio non riuscito: chiamaci allo 031 8130087, ti fissiamo subito l’appuntamento.';
+ b.disabled=false;b.textContent='Prenota la consulenza gratuita';if(ok)f.reset()});
+/* i video partono solo quando sono sullo schermo */
+if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting?x.target.play().catch(()=>{}):x.target.pause()),{threshold:.25});document.querySelectorAll('video[autoplay]').forEach(v=>io.observe(v))}
+</script>
 
 <footer class="foot"><div class="fw">
- <div><a class="brand" href="./"><img src="img/logo.png" alt=""><div><b>Vivantech</b><small>Serramenti · Luisago (CO)</small></div></a>
- <p>Serramenti, persiane, tapparelle, zanzariere, pergole, tende da sole e vetrate panoramiche. Rilievo e posa inclusi.</p></div>
- <nav aria-label="Pagine"><a href="chi-siamo/">Chi siamo</a><a href="cosa-facciamo/">Cosa facciamo</a><a href="dove-siamo/">Dove siamo</a><a href="imprese/">Imprese</a><a href="tre-finestre/#priorita">Il tuo progetto</a><a href="profili/">Schede tecniche</a></nav>
+ <div><a class="brand" href="./"><img src="img/logo.png" alt="" width="44" height="44"><div><b>Vivantech</b><small>Serramenti · Luisago (CO)</small></div></a>
+ <p>Serramenti, persiane, tapparelle, zanzariere, vetrate panoramiche, pergole e tende da sole. Rilievo e posa inclusi.</p></div>
+ <nav aria-label="Pagine"><a href="chi-siamo/">Chi siamo</a><a href="cosa-facciamo/">Cosa facciamo</a><a href="tre-finestre/#priorita">Configuratore 3D</a><a href="dove-siamo/">Dove siamo</a><a href="imprese/">Imprese</a><a href="#prenota">Prenota la consulenza</a><a href="profili/">Schede tecniche</a></nav>
  <address>Vivantech S.r.l.<br>via Milano 3, 22070 Luisago (CO)<br><a href="tel:+390318130087">031 8130087</a><br><a href="mailto:info@vivantechserramenti.com">info@vivantechserramenti.com</a><br>Lun–ven 9:00–13:00 · 14:30–18:30</address>
 </div><p class="legal">© 2026 Vivantech S.r.l. · P.IVA 10122750960</p></footer>
+<div class="dock"><a class="btn" href="#prenota">Prenota la consulenza gratuita</a><a class="gh" href="tel:+390318130087" aria-label="Chiama 031 8130087">✆</a></div>
 </body>
 </html>
