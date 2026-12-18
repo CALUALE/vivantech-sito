@@ -114,7 +114,7 @@ body.booking #snd,body.booking #close{visibility:hidden}
 @media (max-width:640px){.bk{padding:22px 16px 18px}.bChoices,.bGrid,.bFotoGrid{grid-template-columns:1fr}.bQR{grid-template-columns:1fr;justify-items:center;text-align:center}.qrBox{width:180px}}
 body.rendermode{background:transparent}body.rendermode>*:not(#c){display:none!important}
 button{font-family:inherit}
-.top{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 20px;background:rgba(12,31,43,.7);backdrop-filter:blur(10px);border-bottom:1px solid rgba(95,179,217,.18)}
+.top{position:fixed;inset:0 0 auto 0;z-index:42;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 20px;background:rgba(12,31,43,.7);backdrop-filter:blur(10px);border-bottom:1px solid rgba(95,179,217,.18)}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;min-width:0}
 .brand img{width:46px;height:auto;flex:none}
 .brand h1{font-family:var(--display);font-weight:400;font-size:clamp(16px,3vw,28px);letter-spacing:.26em;margin:0;text-transform:uppercase;background:linear-gradient(90deg,#fff,var(--accent) 55%,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap}
@@ -186,6 +186,14 @@ body.busy #colors{opacity:0;pointer-events:none}
 .cta{appearance:none;border:0;background:linear-gradient(90deg,var(--accent),#4fae98);color:#08202a;font-weight:800;border-radius:999px;padding:10px 18px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none}
 .ghost{appearance:none;background:rgba(12,31,43,.6);border:1px solid rgba(255,255,255,.35);color:var(--fg);border-radius:999px;padding:9px 18px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none}
 .cta:focus-visible,.ghost:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.back{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 16px;border-radius:999px;background:#f3f1ea;color:#0c1f2b;font:800 14.5px/1 var(--body);text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.back:hover{background:#fff}
+.back:focus-visible{outline:3px solid #d9943f;outline-offset:3px}
+.top .brand{margin-right:auto}
+.back .s{display:none}
+@media(max-.back span){.back .l{display:none}.back .s{display:inline}.back{padding:8px 12px}}
+.homelink{display:block;margin-top:12px;text-align:center;color:#c9d4dc;font:700 14px var(--body);text-decoration:underline;text-underline-offset:3px}
+.homelink:hover{color:#fff}
 #close{position:fixed;top:78px;right:16px;z-index:20;display:none}
 #snd{position:fixed;top:78px;right:150px;z-index:20;display:none}
 .busy #snd{display:inline-block}
@@ -224,6 +232,7 @@ body.busy #colors{opacity:0;pointer-events:none}
 <svg id="guides" aria-hidden="true"><defs><linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5fb3d9" stop-opacity=".9"/><stop offset="1" stop-color="#5fb3d9" stop-opacity=".15"/></linearGradient></defs><g id="gl"></g></svg>
 <canvas id="c" aria-label="Tre finestre: PVC, fibra di vetro, alluminio"></canvas>
 <header class="top">
+ <a class="back" href="../" aria-label="Torna al sito Vivantech">← <span class="l">Torna al sito</span><span class="s">Home</span></a>
  <a class="brand" href="../"><img src="../img/logo.png" alt="Logo Vivantech"><div><h1>Vivantech</h1><small>Serramenti · Luisago (CO)</small></div></a>
  <a class="tel" href="tel:+390318130087">031 8130087</a>
 </header>
@@ -265,6 +274,7 @@ body.busy #colors{opacity:0;pointer-events:none}
  <div class="btns"><button type="button" class="cta" id="bBook">Prenota la consulenza gratuita</button><button type="button" class="ghost" id="bSheet">Scheda tecnica</button></div>
  <button type="button" class="vidlink" id="bVid" hidden>▶ Guarda il video originale Tecnoplast</button>
  <button type="button" class="qrlink" id="bQR">🎁 Il regalo: provala sulla foto di casa tua</button>
+ <a class="homelink" href="../">← Torna alla Home</a>
 </div>
 <button type="button" class="ghost" id="close">✕ Chiudi</button>
 <button type="button" class="ghost" id="snd" aria-pressed="true" aria-label="Suoni della natura">🔊 Audio</button>
