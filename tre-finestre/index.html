@@ -171,6 +171,7 @@ body.busy #colors{opacity:0;pointer-events:none}
 .prof.duo .prow img{max-width:17vw}
 .pcap{display:flex;justify-content:space-around;width:100%;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#cfe9f2;opacity:0;transition:opacity .8s 1s}
 .pcap[hidden]{display:none}
+.info .prof[hidden]{display:none}
 .info.on .pcap{opacity:.9}
 .zh{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent2);opacity:0;transition:opacity .8s 1s;pointer-events:none;white-space:nowrap}
 .info.on .zh{opacity:.85}
@@ -363,8 +364,10 @@ const M=[
   {model:'P76 NEO',img:'angolo-p76.png',sheet:'scheda-p76.jpg',
    pts:['Profilo da 76 mm rinforzato in ultrafibra, 5/7 camere','Uw 0,85 W/m²K con vetro Ug 0,6','Isolamento acustico fino a 44 dB','Tre guarnizioni per la massima tenuta']}]},
  {k:'alu',label:'Alluminio',depth:.082,frame:.050,sash:.044,meet:.045,models:[
-  {model:'In arrivo',img:null,sheet:null,
-   pts:['Il nuovo profilo in alluminio sarà presto disponibile','Vuoi saperne di più? Chiedi in showroom o al tuo consulente Vivantech']}]}
+  {model:'A80',img:null,sheet:null,
+   pts:['Alluminio a taglio termico, design minimale','Uw 0,9 W/m²K con vetro Ug 0,6','Isolamento acustico fino a 42 dB','Tenuta all’aria classe C5, alla pioggia E1500']},
+  {model:'A75',img:null,sheet:null,
+   pts:['Profilo minimale dal design squadrato e moderno','Disponibile anche con anta a scomparsa (A75 AD)']}]}
 ];
 M.forEach(m=>m.model=m.models.map(x=>x.model).join(' · '));
 const W=1.2,H=1.5,GAP=1.75;
@@ -819,7 +822,7 @@ let sel=null,beamT=0;const beam=document.getElementById('beam'),bp=document.getE
 const pv=new THREE.Vector3();
 function proj(w,x,y,z){pv.set(x,y,z);w.localToWorld(pv);pv.project(camera);return[(pv.x+1)/2*innerWidth,(-pv.y+1)/2*innerHeight]}
 function drawBeam(){
- if(!sel||beamT<=0){beam.style.opacity=0;return}
+ if(!sel||beamT<=0||document.getElementById('prof').hidden){beam.style.opacity=0;return}
  const {ow,oh,D}=sel.userData,img=document.getElementById('iImg').getBoundingClientRect();
  let a,b,c,d;
  if(!mobile){a=proj(sel,-ow/2,oh/2,-D/2);b=proj(sel,-ow/2,-oh/2,-D/2);
