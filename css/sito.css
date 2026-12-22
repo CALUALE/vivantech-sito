@@ -42,8 +42,8 @@ h1,h2,h3{margin:0;font-weight:600;line-height:1.2}
 
 /* ---------- testata ---------- */
 .top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.top .in{width:min(1200px,100%);margin:0 auto;display:flex;align-items:center;gap:18px;padding:10px 20px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg);min-width:0}
+.top .in{width:100%;margin:0;display:flex;align-items:center;gap:18px;padding:10px clamp(14px,2vw,28px)}
+.brand{flex:none;display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--fg)}
 .brand img{width:52px;height:auto}
 .brand b{display:block;font:400 21px/1 var(--brandf);letter-spacing:.22em;text-transform:uppercase;color:var(--navy)}
 .brand small{display:block;white-space:nowrap;margin-top:5px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
@@ -66,7 +66,7 @@ h1,h2,h3{margin:0;font-weight:600;line-height:1.2}
 .drop a{color:var(--fg);text-decoration:none;font:700 17px var(--body);padding:13px 14px;border-radius:12px}
 .drop a:not(.btn):not(.gh):hover,.drop a[aria-current="page"]{background:var(--sand)}
 .drop .btn,.drop .gh{margin-top:6px}
-@media(max-width:1120px){.nav{display:none}.menu{display:block}.acts{margin-left:auto}}
+@media(max-width:1280px){.nav{display:none}.menu{display:block}.acts{margin-left:auto}}
 @media(max-width:700px){.top .btn,.tel .tn{display:none}.tel{width:48px;height:48px;justify-content:center;border:1.5px solid #cdd6dc;border-radius:12px;padding:0;font-size:20px}.brand img{width:42px}.brand b{font-size:17px;letter-spacing:.16em}.brand small{display:none}}
 
 /* ---------- apertura ---------- */
