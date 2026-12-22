@@ -101,6 +101,7 @@ section.dark .eyebrow{color:#9fe3cf}
 .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
 .tile{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow)}
 .tile b{display:block;font:600 30px/1.1 var(--head);color:var(--blue)}
+.tile b em{font-style:normal}
 .tile span{display:block;margin-top:6px;color:var(--soft);font-size:15.5px}
 
 /* passi */
@@ -255,3 +256,22 @@ section.dark .eyebrow{color:#9fe3cf}
  .b2b .gh{width:100%}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ---------- animazioni ---------- */
+.anim .rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.anim .rv.in{opacity:1;transform:none}
+.hero::before,.phero::before{animation:respiro 30s ease-in-out infinite alternate}
+@keyframes respiro{from{transform:scale(1)}to{transform:scale(1.08) translateY(-1%)}}
+.hero .wrap>*,.phero .wrap>*{animation:sale .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .wrap>*:nth-child(2),.phero .wrap>*:nth-child(2){animation-delay:.12s}
+.hero .wrap>*:nth-child(3),.phero .wrap>*:nth-child(3){animation-delay:.24s}
+.hero .wrap>*:nth-child(4),.phero .wrap>*:nth-child(4){animation-delay:.36s}
+.hero .wrap>*:nth-child(5){animation-delay:.48s}
+.hero .wrap>*:nth-child(6){animation-delay:.6s}
+@keyframes sale{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.card,.prod,.tile,.steps3 li{transition:transform .35s ease,box-shadow .35s ease}
+.card:hover,.prod:hover,.tile:hover,.steps3 li:hover{transform:translateY(-4px);box-shadow:0 26px 60px -28px rgba(19,41,58,.45)}
+.anim .card.rv.in:hover,.anim .prod.rv.in:hover,.anim .tile.rv.in:hover,.anim .steps3 li.rv.in:hover{transform:translateY(-4px)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:luce 5s ease-in-out infinite}
+@keyframes luce{0%,70%{left:-60%}100%{left:130%}}
