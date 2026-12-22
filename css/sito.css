@@ -71,8 +71,8 @@ h1,h2,h3{margin:0;font-weight:600;line-height:1.2}
 
 /* ---------- apertura ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;color:var(--onnavy);padding:clamp(64px,12vh,130px) 20px clamp(56px,10vh,110px)}
-.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--img,url(../img/vista-lago.jpg)) var(--pos,center 65%)/cover no-repeat}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(9,24,34,.88) 0%,rgba(9,24,34,.72) 45%,rgba(9,24,34,.35) 100%)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--img,url(../img/lago-como.jpg)) var(--pos,center 55%)/cover no-repeat}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(9,24,34,.78) 0%,rgba(9,24,34,.5) 45%,rgba(9,24,34,.1) 100%)}
 .hero .eyebrow{color:#9fe3cf}
 .hero h1{font:600 clamp(34px,5.2vw,62px)/1.1 var(--head);max-width:16ch;color:#fff}
 .hero .lead{font:italic 500 clamp(20px,2.2vw,26px)/1.35 var(--head);color:#e9efe9;margin:18px 0 0;max-width:34ch}
@@ -83,7 +83,7 @@ h1,h2,h3{margin:0;font-weight:600;line-height:1.2}
 /* apertura delle pagine interne */
 .phero{position:relative;isolation:isolate;overflow:hidden;color:var(--onnavy);padding:clamp(70px,12vh,120px) 20px clamp(48px,8vh,80px)}
 .phero::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--img) var(--pos,center)/cover no-repeat}
-.phero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(9,24,34,.88),rgba(9,24,34,.55))}
+.phero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(9,24,34,.8),rgba(9,24,34,.3))}
 .phero .eyebrow{color:#9fe3cf}
 .phero .ttl,.phero .it{color:#fff}
 .phero .sub{color:var(--onnavy-soft)}
